@@ -65,3 +65,4 @@
 | 63 | [Product of the Last K Numbers](./LeetCode/Medium/Product%20of%20the%20Last%20K%20Numbers) | [LeetCode](https://leetcode.com/problems/product-of-the-last-k-numbers/) | Medium | 24 Nov 2026 | 11:04 am |
 | 64 | [Array Prototype Last](./LeetCode/Easy/Array%20Prototype%20Last) | [LeetCode](https://leetcode.com/problems/array-prototype-last/) | Easy | 07 Dec 2026 | 05:28 pm |
 | 65 | [Allow One Function Call](./LeetCode/Easy/Allow%20One%20Function%20Call) | [LeetCode](https://leetcode.com/problems/allow-one-function-call/) | Easy | 07 Dec 2026 | 05:43 pm |
+| 66 | [To Be Or Not To Be](./LeetCode/Easy/To%20Be%20Or%20Not%20To%20Be) | [LeetCode](https://leetcode.com/problems/to-be-or-not-to-be/) | Easy | 09 Dec 2026 | 09:24 pm |
