@@ -69,3 +69,4 @@
 | 67 | [Apply Transform Over Each Element in Array](./LeetCode/Easy/Apply%20Transform%20Over%20Each%20Element%20in%20Array) | [LeetCode](https://leetcode.com/problems/apply-transform-over-each-element-in-array/) | Easy | 09 Dec 2026 | 09:52 pm |
 | 68 | [Function Composition](./LeetCode/Easy/Function%20Composition) | [LeetCode](https://leetcode.com/problems/function-composition/) | Easy | 10 Dec 2026 | 03:59 pm |
 | 69 | [Return Length of Arguments Passed](./LeetCode/Easy/Return%20Length%20of%20Arguments%20Passed) | [LeetCode](https://leetcode.com/problems/return-length-of-arguments-passed/) | Easy | 10 Dec 2026 | 04:03 pm |
+| 70 | [Sleep](./LeetCode/Easy/Sleep) | [LeetCode](https://leetcode.com/problems/sleep/) | Easy | 10 Dec 2026 | 04:10 pm |
