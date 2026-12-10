@@ -67,3 +67,4 @@
 | 65 | [Allow One Function Call](./LeetCode/Easy/Allow%20One%20Function%20Call) | [LeetCode](https://leetcode.com/problems/allow-one-function-call/) | Easy | 07 Dec 2026 | 05:43 pm |
 | 66 | [To Be Or Not To Be](./LeetCode/Easy/To%20Be%20Or%20Not%20To%20Be) | [LeetCode](https://leetcode.com/problems/to-be-or-not-to-be/) | Easy | 09 Dec 2026 | 09:24 pm |
 | 67 | [Apply Transform Over Each Element in Array](./LeetCode/Easy/Apply%20Transform%20Over%20Each%20Element%20in%20Array) | [LeetCode](https://leetcode.com/problems/apply-transform-over-each-element-in-array/) | Easy | 09 Dec 2026 | 09:52 pm |
+| 68 | [Function Composition](./LeetCode/Easy/Function%20Composition) | [LeetCode](https://leetcode.com/problems/function-composition/) | Easy | 10 Dec 2026 | 03:59 pm |
