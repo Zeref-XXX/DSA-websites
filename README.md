@@ -70,3 +70,4 @@
 | 68 | [Function Composition](./LeetCode/Easy/Function%20Composition) | [LeetCode](https://leetcode.com/problems/function-composition/) | Easy | 10 Dec 2026 | 03:59 pm |
 | 69 | [Return Length of Arguments Passed](./LeetCode/Easy/Return%20Length%20of%20Arguments%20Passed) | [LeetCode](https://leetcode.com/problems/return-length-of-arguments-passed/) | Easy | 10 Dec 2026 | 04:03 pm |
 | 70 | [Sleep](./LeetCode/Easy/Sleep) | [LeetCode](https://leetcode.com/problems/sleep/) | Easy | 10 Dec 2026 | 04:10 pm |
+| 71 | [Generate Fibonacci Sequence](./LeetCode/Easy/Generate%20Fibonacci%20Sequence) | [LeetCode](https://leetcode.com/problems/generate-fibonacci-sequence/) | Easy | 14 Dec 2026 | 12:28 pm |
