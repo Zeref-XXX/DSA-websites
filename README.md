@@ -72,3 +72,4 @@
 | 70 | [Sleep](./LeetCode/Easy/Sleep) | [LeetCode](https://leetcode.com/problems/sleep/) | Easy | 10 Dec 2026 | 04:10 pm |
 | 71 | [Generate Fibonacci Sequence](./LeetCode/Easy/Generate%20Fibonacci%20Sequence) | [LeetCode](https://leetcode.com/problems/generate-fibonacci-sequence/) | Easy | 14 Dec 2026 | 12:28 pm |
 | 72 | [Nested Array Generator](./LeetCode/Medium/Nested%20Array%20Generator) | [LeetCode](https://leetcode.com/problems/nested-array-generator/) | Medium | 14 Dec 2026 | 12:36 pm |
+| 73 | [Interval Cancellation](./LeetCode/Easy/Interval%20Cancellation) | [LeetCode](https://leetcode.com/problems/interval-cancellation/) | Easy | 28 Dec 2026 | 10:42 am |

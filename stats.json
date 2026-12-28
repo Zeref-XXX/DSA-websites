@@ -1,11 +1,11 @@
 {
-  "totalSolved": 89,
+  "totalSolved": 90,
   "currentStreak": 1,
   "maxStreak": 4,
-  "lastSyncDate": "2026-12-14",
-  "todayCount": 2,
+  "lastSyncDate": "2026-12-28",
+  "todayCount": 1,
   "difficultyCounts": {
-    "easy": 30,
+    "easy": 31,
     "medium": 34,
     "hard": 2,
     "basic": 23
@@ -99,7 +99,8 @@
     "LeetCode_Return_Length_of_Arguments_Passed": true,
     "LeetCode_Sleep": true,
     "LeetCode_Generate_Fibonacci_Sequence": true,
-    "LeetCode_Nested_Array_Generator": true
+    "LeetCode_Nested_Array_Generator": true,
+    "LeetCode_Interval_Cancellation": true
   },
   "activityHistory": {
     "2026-07-26": 3,
@@ -143,10 +144,10 @@
     "2026-12-07": 2,
     "2026-12-09": 2,
     "2026-12-10": 3,
-    "2026-12-14": 2
+    "2026-12-14": 2,
+    "2026-12-28": 1
   },
   "todayProblems": [
-    "Generate Fibonacci Sequence",
-    "Nested Array Generator"
+    "Interval Cancellation"
   ]
 }
