@@ -75,3 +75,4 @@
 | 73 | [Interval Cancellation](./LeetCode/Easy/Interval%20Cancellation) | [LeetCode](https://leetcode.com/problems/interval-cancellation/) | Easy | 28 Dec 2026 | 10:42 am |
 | 74 | [Snail Traversal](./LeetCode/Medium/Snail%20Traversal) | [LeetCode](https://leetcode.com/problems/snail-traversal/) | Medium | 29 Dec 2026 | 12:36 pm |
 | 75 | [Check if Object Instance of Class](./LeetCode/Medium/Check%20if%20Object%20Instance%20of%20Class) | [LeetCode](https://leetcode.com/problems/check-if-object-instance-of-class/) | Medium | 30 Dec 2026 | 11:30 am |
+| 76 | [First Bad Version](./LeetCode/Easy/First%20Bad%20Version) | [LeetCode](https://leetcode.com/problems/first-bad-version/) | Easy | 01 Jan 2027 | 07:31 pm |
